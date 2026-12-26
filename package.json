@@ -1,0 +1,1 @@
+{"name":"setia-stellar-agent-pay","version":"1.0.0","description":"AI-agent invoice payments on Stellar testnet with transparent revenue split","main":"agent.js","scripts":{"demo":"node agent.js","test":"node test.js"},"license":"MIT","dependencies":{"@stellar/stellar-sdk":"^13.0.0"}}

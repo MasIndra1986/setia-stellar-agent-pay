@@ -1,0 +1,29 @@
+{
+  "network": "Stellar testnet",
+  "invoice": {
+    "id": "SD-2026-001",
+    "item": "AI video pilot",
+    "totalXLM": 10,
+    "merchantShare": 9,
+    "creatorShare": 1
+  },
+  "merchant": "GBWGY7S3GFGOKEJUVUEG6YIHV2BNBUFNUJKYXRFOXH6GHULJ52Z3F56L",
+  "customer": "GDB7INHV47NOY6UPNCCKMWDEPBYB64MLWQHXXIN7JWH7MAXC6Z53LU26",
+  "creator": "GDBRXZXJKVYDNFBPN2C4JTYULUNS7SVGHPUZEM53HZM3HXYKIULZRFKO",
+  "transactions": [
+    {
+      "hash": "d0e6b62a5777e5f9d4160af4fec327f7ad3bcb2fb7998b8714b57c6265b40811",
+      "ledger": 6450901,
+      "amount": 9,
+      "to": "merchant"
+    },
+    {
+      "hash": "f1ed075379cc070f40dfed214b1fe446c19384b7f473756d41948ae4c347248b",
+      "ledger": 6450902,
+      "amount": 1,
+      "to": "creator"
+    }
+  ],
+  "explorer": "https://horizon-testnet.stellar.org/transactions/d0e6b62a5777e5f9d4160af4fec327f7ad3bcb2fb7998b8714b57c6265b40811",
+  "createdAt": "2026-12-26T09:42:49.955Z"
+}
